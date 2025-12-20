@@ -1,0 +1,5 @@
+{
+  "name": "Youtube Thumbnails",
+  "description": "A cinematic dashboard for managing and generating YouTube thumbnails for the Movie Matters channel using Gemini AI.",
+  "requestFramePermissions": []
+}
